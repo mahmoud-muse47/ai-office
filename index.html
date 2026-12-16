@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+    <title>AI Office — EGX Company</title>
+    <meta name="description" content="مكتبك الافتراضي: فريق وكلاء ذكاء اصطناعي لشركة أبحاث وتداول في البورصة المصرية." />
+    <meta name="theme-color" content="#05080F" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="AI Office" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="stylesheet" href="./cairo.css" />
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('aioffice.settings.v1') || '{}');
+        var l = s.lang || 'ar';
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./app.js"></script>
+    <link rel="stylesheet" crossorigin href="./app.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

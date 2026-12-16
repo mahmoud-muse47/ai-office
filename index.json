@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "seed": "2026-12-17",
+  "employees": [
+    "adam.json",
+    "omar.json",
+    "sara.json",
+    "layla.json",
+    "nour.json",
+    "karim.json",
+    "mona.json",
+    "youssef.json"
+  ]
+}
